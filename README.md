@@ -2,7 +2,7 @@
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/a30bde48-e39d-4b11-8749-3401bcb82a68" width="150">
-  <h1><span>ESP32-DIV</span></h1>
+  <h1><span>ESP32-Destroyer</span></h1>
 </div>
 
   <p>
